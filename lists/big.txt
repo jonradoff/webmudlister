@@ -900,3 +900,4 @@ The Isles NiMUD clone|moemuds.com|5333||0
 Lords of War 4.0|moemuds.com|5334||0
 Echoes in Time|moemuds.com|5335||0
 Maliss|173.28.12.230|6666||0
+Legends of Future Past|lofp.metavert.io|4000|https://lofp.metavert.io|0
